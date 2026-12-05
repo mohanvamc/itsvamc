@@ -23,7 +23,8 @@ a:hover { text-decoration: underline; }
 header.hero { padding: 96px 0 56px; }
 header.hero .eyebrow { color: var(--accent); font-size: 0.9rem; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 8px; }
 header.hero h1 { font-size: 2.6rem; margin: 0 0 8px; }
-header.hero .tagline { color: var(--text-dim); font-size: 1.15rem; margin-bottom: 28px; max-width: 620px; }
+header.hero .tagline { color: var(--text); font-size: 1.15rem; font-weight: 600; margin-bottom: 4px; max-width: 620px; }
+header.hero .tagline-sub { color: var(--text-dim); font-size: 1.05rem; margin-bottom: 28px; max-width: 620px; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn { display: inline-block; padding: 10px 20px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; }
 .btn-primary { background: var(--accent); color: #06251f; }
