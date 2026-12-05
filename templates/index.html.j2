@@ -25,20 +25,15 @@
   {{ about_html }}
 </section>
 
-<section id="projects">
-  <h2>Projects</h2>
-  <div class="grid">
-    {% for p in projects %}
-    <div class="card">
-      <h3>{{ p.title }}</h3>
-      <p>{{ p.description_html | replace("<p>", "") | replace("</p>", "") }}</p>
-      <div class="tags">
-        {% for tag in p.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
-      </div>
-      <div class="btn-row">
-        {% if p.code_url %}<a href="{{ p.code_url }}">Code</a>{% endif %}
-        {% if p.demo_url %}<a href="{{ p.demo_url }}">Demo</a>{% endif %}
-      </div>
+<section id="timeline">
+  <h2>Career Timeline</h2>
+  <div class="ctimeline">
+    {% for job in experience %}
+    <div class="ctimeline-node">
+      <div class="bubble"></div>
+      <div class="ct-role">{{ job.title }}</div>
+      <div class="ct-co">{{ job.company }} ({{ job.location }})</div>
+      <div class="ct-yrs">{{ job.dates }}</div>
     </div>
     {% endfor %}
   </div>
@@ -52,20 +47,6 @@
     <p>{{ group.skills | join(", ") }}</p>
   </div>
   {% endfor %}
-</section>
-
-<section id="timeline">
-  <h2>Career Timeline</h2>
-  <div class="ctimeline">
-    {% for job in experience %}
-    <div class="ctimeline-node">
-      <div class="bubble"></div>
-      <div class="ct-role">{{ job.title }}</div>
-      <div class="ct-co">{{ job.company }}</div>
-      <div class="ct-yrs">{{ job.dates }}</div>
-    </div>
-    {% endfor %}
-  </div>
 </section>
 
 <section id="experience">
@@ -104,6 +85,26 @@
     <p class="meta">Last updated: {{ profile.last_updated }}</p>
   </div>
 </section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    {% for p in projects %}
+    <div class="card">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.description_html | replace("<p>", "") | replace("</p>", "") }}</p>
+      <div class="tags">
+        {% for tag in p.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+      </div>
+      <div class="btn-row">
+        {% if p.code_url %}<a href="{{ p.code_url }}">Code</a>{% endif %}
+        {% if p.demo_url %}<a href="{{ p.demo_url }}">Demo</a>{% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
 
 <footer>
   &copy; {{ profile.name }}. Built with Python, Markdown &amp; Jinja2 &mdash; hosted free on GitHub Pages.
