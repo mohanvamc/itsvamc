@@ -1,51 +1,50 @@
+title: Senior Site Reliability Engineer
+company: F5, Inc.
+company_url: https://www.f5.com/
+location: Hyderabad, India
+dates: 2024 - Present
+context: NGINX SaaS Products
+---
+- Build and maintain Infrastructure as Code for the full stack — EKS, PostgreSQL, ClickHouse, Kafka, Grafana, IAM, cert-manager — with Renovate bot automating dependency updates
+- Run end-to-end observability across AWS/GCP/Azure product stacks using OpenTelemetry, working closely with dev teams; introduced ML-assisted alert correlation to cut noise, and handled P1/P2 incidents to meet SLAs
+- Delivered the POC for NGINX-as-a-Service on GCP and helped take it through to a complete product and GA with the team
+- Automated migration of manually-managed cloud resources and secrets into Azure Key Vault and HashiCorp Vault using Terraform + Python; drove cost savings by right-sizing and decommissioning underutilized infrastructure
+- Set SLOs and error budgets, and led zero-downtime deployments and upgrades across the stack
+===
 title: Site Reliability Engineer
 company: Mambu
 company_url: http://mambu.com/
 location: Singapore
-dates: May 2018 - Present
+dates: May 2018 - 2024
 context: SaaS Banking Platform
 ---
-- Write Infrastructure as Code (IaC) using Terraform for multicloud environments
-- Support application and infrastructure releases using GitLab pipelines
-- Migrating legacy monolith infrastructure to microservices-based architecture
-- Work with Release Management on product deployments
-- Monitor, manage and handle incidents during APAC business hours; support POCs and client requirements for delivery and sales teams
+- Wrote Infrastructure as Code (Terraform) for multicloud environments
+- Supported application/infrastructure releases via GitLab pipelines; migrated legacy monolith infrastructure toward microservices on Kubernetes
+- Monitored, managed and handled incidents during APAC business hours
 ===
 title: Engineering Specialist
 company: Element14
 company_url: https://sg.element14.com/
 location: Singapore
-dates: Feb 2013 - May 2018
-context: Technology Products Distributor
+dates: 2013 - 2018
+context: Electronics Distribution
 ---
-- Managed company's Unix infrastructure during APAC work hours
-- Supported 500+ physical and 1500+ virtual Linux/ESX servers
-- Handled major P1/P2 incidents; reviewed changes in CAB meetings
-- Automated sysadmin tasks using Bash, Ansible, Docker, Red Hat Satellite, Jenkins, Cobbler Kickstart
-- Managed local APAC datacenter including racking, cabling, OS installs for IBM x Series servers, storage, tape libraries
-- Supported company's e-commerce site and PCP (payment card processing) systems
+- Unix infrastructure for 2000+ servers; P1/P2 incident handling; automation with Bash/Ansible/Docker/Jenkins
 ===
 title: Unix SME / Technical Lead
 company: UBS AG
 company_url: https://www.ubs.com/sg
-location: Singapore & India (via Cognizant)
-dates: Mar 2009 - Feb 2013
-context: Investment Bank
+location: Singapore & India
+dates: 2009 - 2013
+context: Wealth Management Americas
 ---
-- Solaris/Unix support for L2/L3 issues; incident handling and RCA
-- SME for Wealth Management Americas Unix infrastructure
-- OS installs, patches, hardware fixes for servers and storage
-- Planned and executed break-fix changes/restores using Veritas NetBackup
+- Solaris/Unix L2/L3 support and incident RCA, Wealth Management Americas
 ===
 title: Senior Systems Engineer
 company: Locuz
 company_url: https://www.locuz.com/in/
 location: India
-dates: Jun 2007 - Mar 2009
+dates: 2007 - 2009
 context: Datacenter and HPC Solutions
 ---
-- Administered Solaris servers (LDOMs, ZFS, LDAP, DNS) with remote and onsite support
-- Racked, cabled and installed Solaris servers, storage and hardware in client datacenters
-- Performed Jumpstart/Kickstart PXE installs across hundreds of servers
-- Replaced parts for Sun x86, SPARC, HP and Dell servers
-- Configured NetApp and ESX storage
+- Solaris administration, datacenter builds, Jumpstart/Kickstart deployments

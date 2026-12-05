@@ -1,5 +1,3 @@
-I'm Vamsi, a Site Reliability / Platform Engineer with a background spanning Unix systems administration, datacenter operations, and modern cloud infrastructure automation.
+15+ years as a Senior SRE / Infrastructure / DevOps Engineer, currently keeping multi-cloud SaaS products built on NGINX running at F5 — now putting that background to work in MLOps, AIOps, and LLMOps, building RAG pipelines, multi-agent systems, and evaluation/observability tooling for LLM applications along the way.
 
-I specialize in Infrastructure as Code, multi-cloud platform engineering, and keeping production systems reliable at scale. My work has spanned SaaS banking platforms, large distribution/e-commerce infrastructure, and investment banking systems — across Singapore and India.
-
-I'm currently focused on Terraform-driven multicloud infrastructure, GitLab CI/CD pipelines, and migrating legacy monoliths to microservices-based architecture.
+A natural fit for AI Infrastructure Engineer, ML Platform Engineer, MLOps Engineer, and AIOps Engineer roles.

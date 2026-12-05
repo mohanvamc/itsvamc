@@ -17,7 +17,6 @@
   <div class="btn-row">
     <a class="btn btn-outline" href="{{ profile.github }}">GitHub</a>
     <a class="btn btn-outline" href="{{ profile.linkedin }}">LinkedIn</a>
-    <a class="btn btn-outline" href="mailto:{{ profile.email }}">Email</a>
   </div>
 </header>
 
@@ -55,6 +54,20 @@
   {% endfor %}
 </section>
 
+<section id="timeline">
+  <h2>Career Timeline</h2>
+  <div class="ctimeline">
+    {% for job in experience %}
+    <div class="ctimeline-node">
+      <div class="bubble"></div>
+      <div class="ct-role">{{ job.title }}</div>
+      <div class="ct-co">{{ job.company }}</div>
+      <div class="ct-yrs">{{ job.dates }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
 <section id="experience">
   <h2>Experience</h2>
   {% for job in experience %}
@@ -84,10 +97,9 @@
 <section id="contact">
   <h2>Curriculum Vitae</h2>
   <div class="contact-card">
-    <p>Download my complete professional profile, or view it as a webpage.</p>
+    <p>Download my complete professional profile as a PDF.</p>
     <div class="btn-row" style="justify-content:center;">
-      <a class="btn btn-primary" href="{{ profile.resume_pdf }}">Download Full CV</a>
-      <a class="btn btn-outline" href="resume.html">View Online Resume</a>
+      <a class="btn btn-primary" href="{{ profile.resume_pdf }}" download>Download CV (PDF)</a>
     </div>
     <p class="meta">Last updated: {{ profile.last_updated }}</p>
   </div>

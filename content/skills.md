@@ -1,20 +1,17 @@
-## DevOps Tools & Cloud Platforms
-Terraform, HashiCorp Vault, Docker, Kubernetes, GitLab CI/CD, AWS, GCP, Azure
+## Core Infra & SRE
+Linux/Unix/Solaris, RHEL, HashiCorp Vault, Nginx, PostgreSQL/MySQL/ClickHouse
 
-## Operating Systems
-Container OS, Amazon Linux, RHEL, Unix/Linux, Solaris, Windows
+## Deployment, CI/CD & Infrastructure
+Terraform, Docker, Kubernetes (EKS), GitLab CI/CD, GitHub Actions, multi-cloud (AWS, GCP, Azure)
 
-## Databases
-PostgreSQL, MySQL, Oracle
+## Monitoring, Governance & Reliability
+Prometheus, Grafana, OpenTelemetry, Datadog, Dynatrace, incident management & on-call practice, LLM safety/privacy guardrails, automated evaluation & feedback loops
 
-## Programming & Scripting
-Python, Bash, Go
+## MLOps & Scalable ML Systems
+Python (pandas, ML scripting), vector databases, RAG system design, LLM evaluation & experiment comparison, applying Kubernetes/IaC patterns to ML workloads
 
-## Web & App Servers
-Nginx, Apache, Tomcat, LAMP stack, WebSphere, WebLogic
+## Production-Ready ML Pipelines
+RAG ingestion & indexing, prompt engineering & versioning, embeddings, tool-calling agents, FastAPI-style service wrapping
 
-## Monitoring & Observability
-Dynatrace, Datadog, Loggly, Prometheus, Nagios, Opsgenie, Site24x7, Status Page
-
-## Collaboration & Ticketing
-ServiceNow, Jira, Confluence, Google Workspace, Office 365, Slack, MS Teams
+## LLMOps & Agentic AI
+Multi-agent orchestration, memory management, tool use, RAG architecture, LLM output evaluation
